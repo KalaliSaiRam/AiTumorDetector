@@ -123,7 +123,7 @@ export default function DoctorAnalytics() {
         </motion.div>
 
         <motion.div variants={itemVariants} className="glass-panel p-8 border-emerald-500/30 shadow-[0_0_30px_rgba(16,185,129,0.15)] bg-gradient-to-b from-emerald-500/10 to-transparent flex flex-col justify-between group hover:scale-[1.02] transition-transform">
-          <p className="text-sm font-bold text-emerald-400 tracking-widest uppercase truncate drop-shadow-md">Clean / No Tumor</p>
+          <p className="text-sm font-bold text-emerald-400 tracking-widest uppercase truncate drop-shadow-md">No Tumor</p>
           <div className="mt-4">
             <p className="text-6xl font-black text-white drop-shadow-xl">{distribution.clean}</p>
             <p className="text-slate-400 mt-2 font-medium">Cleared Patients</p>
