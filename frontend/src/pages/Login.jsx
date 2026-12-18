@@ -83,7 +83,7 @@ export default function Login() {
 
           <motion.div variants={itemVariants} className="flex gap-8">
             <div className="flex flex-col gap-1">
-              <span className="text-3xl font-black text-white">99.4%</span>
+              <span className="text-3xl font-black text-white">99.53%</span>
               <span className="text-xs text-slate-500 uppercase font-bold tracking-widest">Model Accuracy</span>
             </div>
             <div className="w-px h-12 bg-[#333]"></div>
